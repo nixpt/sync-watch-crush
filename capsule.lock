@@ -8,13 +8,13 @@ ref = "tag:v0.1.1"
 rev = "77ee58777eb90e67f061884514055b521a7a6a8d"
 
 [[git]]
-name = "table"
-url = "https://github.com/nixpt/table-crush"
-ref = "tag:v0.1.0"
-rev = "1b73e678f92d7963e0296001bf6169fdcc9780d3"
-
-[[git]]
 name = "log"
 url = "https://github.com/nixpt/log-crush"
 ref = "tag:v0.1.0"
 rev = "98d396fef8040ee0531d694936cd4b76fbb2497a"
+
+[[git]]
+name = "table"
+url = "https://github.com/nixpt/table-crush"
+ref = "tag:v0.1.0"
+rev = "1b73e678f92d7963e0296001bf6169fdcc9780d3"
