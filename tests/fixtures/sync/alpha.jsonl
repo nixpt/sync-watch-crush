@@ -1,0 +1,4 @@
+{"id":"1","from":"ana","ts":"2026-12-01T10:00:00Z","type":"note","body":"first message"}
+{"id":"2","from":"bo","ts":"2026-12-01T10:05:30.250Z","type":"note","body":"second\nmessage spans lines and is long enough to be cut at the width limit"}
+
+{"id":"3","from":"ana","ts":"not-a-time","type":"note","body":"bad timestamp"}

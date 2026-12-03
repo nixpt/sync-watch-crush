@@ -1,0 +1,35 @@
+[capsule]
+name        = "sync-watch"
+version     = "0.1.0"
+description = "Show recent messages from JSONL chat channels as tables (built from registry capsules: kaal, table, log)."
+entry       = "src/main.crush"
+language    = "crush"
+category    = "cli"
+license     = "MIT OR Apache-2.0"
+
+[capabilities]
+required = ["fs.read", "fs.list", "time.now"]
+optional = []
+
+[resources]
+# Whole channel files are parsed on every run; large channels need more than the VM default.
+gas = 500000000
+
+[[dependencies]]
+name = "kaal"
+git = "https://github.com/nixpt/kaal-crush"
+tag = "v0.1.1"
+# rev 77ee58777eb90e67f061884514055b521a7a6a8d, caps []
+
+[[dependencies]]
+name = "table"
+git = "https://github.com/nixpt/table-crush"
+tag = "v0.1.0"
+# rev 1b73e678f92d7963e0296001bf6169fdcc9780d3, caps []
+
+[[dependencies]]
+name = "log"
+git = "https://github.com/nixpt/log-crush"
+tag = "v0.1.0"
+# rev 98d396fef8040ee0531d694936cd4b76fbb2497a, caps []
+
