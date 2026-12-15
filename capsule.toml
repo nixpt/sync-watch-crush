@@ -1,6 +1,6 @@
 [capsule]
 name        = "sync-watch"
-version     = "0.1.0"
+version     = "0.1.1"
 description = "Show recent messages from JSONL chat channels as tables (built from registry capsules: kaal, table, log)."
 entry       = "src/main.crush"
 language    = "crush"
@@ -8,7 +8,7 @@ category    = "cli"
 license     = "MIT OR Apache-2.0"
 
 [capabilities]
-required = ["fs.read", "fs.list", "time.now"]
+required = ["fs.list", "fs.read", "io.print", "sys.args", "time.now"]
 optional = []
 
 [resources]
